@@ -109,3 +109,6 @@ This is a simple application that shows the loading screen messages from the Cla
 * Supercell employees will never ask you for your Game Center password.
 * Sign in using your Google+ account to safeguard your progress.
 * Sign in using your Game Center account to safeguard your progress.
+
+## Where can be these messages used?
+You can use this code to build your own [Clash of Clans hack](http://clashofclans.ringbuzz.com/de/) related application or simply give tips to the users who visit your site. The messages were gathered directly from the game without any modification as they appear on Android and iOS devices. 
